@@ -1,7 +1,7 @@
 To create your own bracket that will be picked up by the update log, you'll need to inherit from the [TaggedSegment](https://github.com/SmashPhil/UpdateLog/blob/main/Source/UpdateLog/UpdateLog/TaggedSegments/TaggedSegment.cs) class.  
 
 ### Tags
-These 2 values will determine what the parser is matching against when checking the generated regex.  
+These 2 values will determine what the parser is matching against when checking the auto-generated regex.  
 For example:  
 `<tag>` would be the opening tag and `</tag>` would be the closing tag.
 Final Result:  
