@@ -32,6 +32,7 @@ This will create a new section upon parsing (functionally speaking these may pre
 **Inline Brackets**  
 In the same nature as RichText brackets, you may also use these 2 custom brackets in the middle of a body of text.  
 
+**NOTE: These still struggle a little bit in some edge cases to properly calculate the coordinate of the underline (in both cases) so I will need to update this later down the road when I have time to fix it. It's not largely off where it should be but it may shift a little bit left or right depending on bold letters or font changes in the section. Double check in-game to verify that it's where you'd like it to be or consider changing up your section and where this underline will appear**  
 `<u></u>`  
 Creates an underline for the text within the brackets.  
 
