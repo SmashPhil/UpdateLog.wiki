@@ -23,6 +23,9 @@ This will display the inner text in bold with an underline striking across the e
 `<img></img>`  
 This will draw the image given a relative file path (from the `UpdateLog/Images` folder, you must also include the file extension ie. testImage.png). The image is drawn horizontally centered in the dialog window.  
 
+`<gif></gif>`  
+Similarly to the <img/> tag, you can use a gif tag that points to the directory of a bunch of images to show the images in sequence. You can then set attributes inside the gif tag to set the height and width of the gif as well as the fps it is drawn at and the delay between restarting the gif over again. I will warn you however that including many images or frames to create longer gifs will increase the size of your mod substantially. You can compress the images to alleviate this a bit but I suggest not using gifs entirely.
+
 `<s/>`  
 This will create a new section upon parsing (functionally speaking these may prevent issues with large bodies of text by breaking it up into separate sections upon parsing). Also functions the same as a new line.  
 
